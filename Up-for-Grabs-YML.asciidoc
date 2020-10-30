@@ -1,0 +1,16 @@
+Help write the Geek.Zone YML file for "https://up-for-grabs.net/[Up for Grabs]".
+
+----
+
+name: Geek.Zone
+desc: A brief description of the project
+site: https://Geek.Zone/Dev
+tags:
+  - tags
+  - relevant
+  - to
+  - the
+  - project
+upforgrabs:
+  name: Geek.Zone
+  link: https://github.com/GeekZoneHQ/web/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
