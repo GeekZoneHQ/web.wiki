@@ -33,6 +33,7 @@ This page contains notes for the initial stages of web infrastructure for Geek.Z
   - Ansible, Chef, etc
 - Generic Infrastructure
   - Kubernetes, Nomad, etc
+  - Rancher to setup Kubernetes?
 - Centralised logging
   - fluentd/td-agent (same thing but has two names)
   - TIG Stack
