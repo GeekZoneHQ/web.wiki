@@ -24,3 +24,23 @@ This page contains notes for the initial stages of web infrastructure for Geek.Z
 - :nice-to-have: It would be nice if contributors could deploy their pull requests to a separate environment
 - :future: Allow other software to be deployed to the Geek.Zone AWS account
   - This means something generic like Kubernetes, Nomad, etc
+
+## Problems and Tools that should be explored
+
+- Automated provisioning of AWS services
+  - Terraform
+  - Cloudformation
+  - Ansible, Chef, etc
+- Generic Infrastructure
+  - Kubernetes, Nomad, etc
+- Centralised logging
+  - fluentd/td-agent (same thing but has two names)
+  - TIG Stack
+  - ELK stack
+  - commercial offerings like Datadog?
+- Centralised metrics
+  - Telegraf
+  - commercial offerings like Datadog?
+- Alarms
+  - Grafana Alarms
+  - Cloudwatch Alarms?
